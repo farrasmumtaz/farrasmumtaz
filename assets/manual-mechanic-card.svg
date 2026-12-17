@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="153" viewBox="0 0 600 153">
+<title>ManualMechanic — Hydraulic maintenance &amp; diagnosis</title>
+<rect x="1" y="1" width="598" height="151" rx="13" fill="#100e13" stroke="#4a2a31"/>
+<path d="M1 42h598" stroke="#4a2a31"/>
+<g fill="#ff7868"><rect x="23" y="18" width="8" height="8" rx="1"/><rect x="34" y="18" width="8" height="8" rx="1" opacity=".65"/><rect x="45" y="18" width="8" height="8" rx="1" opacity=".35"/></g>
+<g font-family="monospace">
+<text x="64" y="27" fill="#ff8979" font-size="16" font-weight="bold">ManualMechanic</text>
+<text x="578" y="27" text-anchor="end" fill="#ccaeb1" font-size="12">SINCE OCT 2026</text>
+<text x="23" y="72" fill="#faebec" font-size="20" font-weight="bold">Hydraulic maintenance &amp; diagnosis</text>
+<text x="23" y="99" fill="#d0b4b7" font-size="16">Simulated sensors · cited equipment manuals</text>
+<text x="23" y="130" fill="#ff8979" font-size="15">React / NestJS / PostgreSQL</text>
+<text x="577" y="129" text-anchor="end" fill="#ff8979" font-size="21">↗</text>
+</g></svg>
