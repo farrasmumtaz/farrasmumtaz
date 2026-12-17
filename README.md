@@ -12,16 +12,21 @@ I'm Farras Mumtaz, an Informatics student at Telkom University. I build full-sta
 
 ## `$ git log --graph`
 
-- **Dec 2026 · CLEARANCE** — Shipped a scroll-driven 3D exploded view and linked the RAM demo to the fit simulator. [View commit](https://github.com/farrasmumtaz/clearance/commit/95fc74a)
-- **Oct 2026–Present · ManualMechanic** — Building the platform around hydraulic fault diagnosis, equipment manuals, and component-level maintenance history. [View repository](https://github.com/farrasmumtaz/manual-mechanic)
+![Project milestones — CLEARANCE 3D and RAM fit demo, plus ManualMechanic maintenance history](./assets/project-timeline.svg)
+
+[View CLEARANCE commit](https://github.com/farrasmumtaz/clearance/commit/95fc74a) · [Explore ManualMechanic](https://github.com/farrasmumtaz/manual-mechanic)
 
 ## `$ ls stack/`
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,threejs,nodejs,nestjs,go,python,postgres,prisma,docker,githubactions&amp;perline=6" alt="TypeScript, React, Next.js, Three.js, Node.js, NestJS, Go, Python, PostgreSQL, Prisma, Docker and GitHub Actions" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,threejs,nodejs,nestjs,go,python,postgres,prisma,docker,githubactions&amp;perline=6" alt="TypeScript, React, Next.js, Three.js, Node.js, NestJS, Go, Python, PostgreSQL, Prisma, Docker and GitHub Actions" />
+</p>
 
 ## `$ gh profile activity`
 
-<img width="390" src="https://github-stats-extended.vercel.app/api/top-langs/?username=farrasmumtaz&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=100e13&amp;title_color=ff8971&amp;text_color=f4e3e2&amp;cache_seconds=21600" alt="Language distribution in public repositories" />
-<img width="390" src="https://streak-stats.demolab.com?user=farrasmumtaz&amp;theme=dark&amp;background=100E13&amp;ring=FF6857&amp;fire=FF6857&amp;currStreakLabel=FF8971&amp;hide_border=true&amp;timezone=Asia%2FJakarta" alt="GitHub contribution streak" />
+<p align="center">
+<img width="47%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=farrasmumtaz&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=100e13&amp;title_color=ff8971&amp;text_color=f4e3e2&amp;cache_seconds=21600" alt="Language distribution in public repositories" />
+<img width="47%" src="https://streak-stats.demolab.com?user=farrasmumtaz&amp;theme=dark&amp;background=100E13&amp;ring=FF6857&amp;fire=FF6857&amp;currStreakLabel=FF8971&amp;hide_border=true&amp;timezone=Asia%2FJakarta" alt="GitHub contribution streak" />
+</p>
 
 [View the GitHub contribution calendar ↓](https://github.com/farrasmumtaz#contribution-graph)
