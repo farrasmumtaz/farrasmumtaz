@@ -1,9 +1,3 @@
-![Farras Mumtaz — pixel-art workstation with a terminal, a night window, and a sleeping cat](./assets/retro-workstation.svg)
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&amp;size=14&amp;color=7EE7B5&amp;center=true&amp;vCenter=true&amp;width=340&amp;height=42&amp;lines=%24%20whoami%3A%20Farras%20Mumtaz%3B%24%20stack%3A%20Full-stack%20%2B%203D%20web%3B%24%20status%3A%20building%20CLEARANCE" alt="Farras Mumtaz, full-stack and 3D web, building CLEARANCE" />
-</p>
-
 ![Animated pixel-art portrait of Alex](./assets/retro-alex.gif)
 
 ░▒▓█▓▒░
