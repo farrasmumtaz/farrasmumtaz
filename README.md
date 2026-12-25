@@ -4,7 +4,7 @@
 
 ---
 
-### `$ cat about.md` · About
+### About
 
 **Farras Mumtaz** · Informatics student at Telkom University
 
@@ -14,7 +14,7 @@ I build full-stack apps with a focus on backend engineering, API development and
 
 ---
 
-### `$ cat stack.txt` · Tech stack
+### Tech stack
 
 <table align="center">
   <tr>
@@ -37,7 +37,7 @@ I build full-stack apps with a focus on backend engineering, API development and
 
 ---
 
-### `$ ls projects/` · Selected projects
+### Selected projects
 
 <p align="center">
   <a href="https://github.com/farrasmumtaz/manual-mechanic"><img width="100%" src="./assets/project-manual-mechanic.svg" alt="ManualMechanic: AI flow from hydraulic diagnosis to parts procurement" /></a>
@@ -51,7 +51,7 @@ I build full-stack apps with a focus on backend engineering, API development and
 
 ---
 
-### `$ ./stats --live` · GitHub activity
+### GitHub activity
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=farrasmumtaz&amp;show_icons=true&amp;bg_color=0F1F26&amp;title_color=7EE7B5&amp;text_color=CFD8DC&amp;icon_color=E8D5A0&amp;border_color=2A4A55" alt="Farras Mumtaz's GitHub statistics" />
@@ -73,5 +73,3 @@ I build full-stack apps with a focus on backend engineering, API development and
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=farrasmumtaz&color=1f3a45&style=flat-square&label=VISITS" alt="Profile views" />
 </p>
-
-<p align="center"><code>$ echo "thanks for stopping by"</code></p>
